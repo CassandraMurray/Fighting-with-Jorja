@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fighting with Jorja - Fundraiser</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2em;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .register-button {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 15px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Fighting with Jorja Bowls Tournament</h1>
+    <p><strong>Date:</strong> Saturday, 4th October, 2025<br>
+    <strong>Location:</strong> Lowlands Bowling Club</p>
+
+    <p>Join us for a fun-filled day of bowls to raise money for Jorja Hamilton who is currently fighting Stage 4 Breast Cancer! The day will include a Bowls Tournament, games, BBQ and Raffle!</p>
+
+    <h2>How to Register</h2>
+    <p>Click below to register your team:</p>
+    <a class="register-button" href="https://protect2.fireeye.com/v1/url?k=31323334-501cfaeb-3135215c-454455535732-52f7d66cf9700821&q=1&e=d0d5703c-dfa8-4fa7-abfa-70eb6b2640f0&u=https%3A%2F%2Fyourformlink.com%2F" target="_blank">Register Your Team</a>
+
+    <h2>Contact</h2>
+    <p>If you have questions, email us at cassie_chambers89@hotmail.com <a href="mailto:cassie_chambers89@hotmail.com"></a></p>
+</body>
+</html>
